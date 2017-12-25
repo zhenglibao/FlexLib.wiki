@@ -1,15 +1,17 @@
-* 基于xml格式的布局文件
-* 控件与变量自动绑定
-* 默认支持onPress事件
-* 支持大量的布局属性 (padding/margin/width/...)
-* 支持视图属性 (eg: bgColor/fontSize/...)
-* 支持引用预定义的风格
-* 视图属性支持扩展
-* 支持模态显示视图
-* 表格cell高度动态计算
-* 完美适配iPhone X
-* 支持运行时更新界面
-* 支持自动调整view的区域来躲避键盘
-* 支持键盘工具栏来切换输入框
-* release模式下支持使用缓存机制加快速度
-* 内置支持批量查看程序中所有布局功能(Control+V)
+* layout based on xml format
+* auto variable binding
+* onPress event binding
+* support layout attribute (padding/margin/width/...)
+* support view attribute (eg: bgColor/fontSize/...)
+* support reference predefined style
+* view attributes extensible
+* support modal view
+* table cell height calculation
+* support iPhoneX perfectly
+* support hot preview
+* auto adjust view to avoid keyboard
+* keyboard toolbar to switch input field
+* cache support for release mode
+* support Swift project
+* view all layouts in one page (Control+V)
+* multi-language support
