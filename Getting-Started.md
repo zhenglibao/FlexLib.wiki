@@ -49,6 +49,3 @@ HelloWordVC* vc = [[HelloWord alloc]init];
 [navigationController pushViewController:vc animated:YES];
 ```
 ### Build & run it.
-It will looks:
-![helloword](https://raw.githubusercontent.com/zhenglibao/FlexLib/master/Doc/res/HelloWord.png)
-
