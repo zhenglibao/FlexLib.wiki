@@ -1,10 +1,12 @@
 ### Cmd+R or Cmd+D not work
+
 Please check your simulator setting:
 goto "Hardware -> Keyboard", checked "Use the Same Keyboard as
 macOS" and "Connect Hardware keyboard"
 If still not work, please restart your simulator and Xcode.
 
 ### Cmd+R shortcut works, but ui not refresh
+
 Please check your simulator network, make sure your mac http server is accessible on safari.
 
 Possible reasons & solutions:
@@ -15,6 +17,7 @@ Possible reasons & solutions:
 * Turn off wifi, then turn on it.
 
 ### How to localize layout file
+
 In layout file, only view attribute support multi-language. For the attribute value, you can use @ to reference the string in Localizable.strings. Like
 
 ```xml
@@ -29,6 +32,17 @@ The label text will be @title, not the string in Localizable.strings.
 By default, the framework will fetch the localizable string from mainBundle. You can implement bundleForStrings in owner to change it.
 
 ### Should I write a custom base class from FlexBaseVC for my project?
+
 Yes, I recommend it. Although FlexBaseVC works well in most case, you may need some custom behaviour like different safe area for iPhoneX, custom keyboard toolbar etc. 
+
+### Can I use my custom view class in xml layout file?
+
+Of course you can. But your custom view class must conform with the following rules:
+* All the initialization must be done in init method. Any other init function like initWith... will not be called.
+* You can extend view attributes with FLEXSET macro, then you can set the attribute in xml file.
+Then you can use your custom view.
+
+
+
 
 
