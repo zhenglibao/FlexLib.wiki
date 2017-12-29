@@ -37,6 +37,7 @@ The name 'HelloWordVC' is not necessary, but it will simplify to init the view c
 
 This file looks:
 ```xml
+<?xml version="1.0" encoding="utf-8"?>
 <UIView layout="flex:1,justifyContent:center,alignItems:center" attr="bgColor:white">
     <UILabel attr="fontSize:16,color:#333333,text:helloWord"/>
 </UIView>
