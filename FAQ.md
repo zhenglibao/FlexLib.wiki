@@ -27,3 +27,8 @@ Notice: if the first character is @, you should use @@ instead of @. Like
 The label text will be @title, not the string in Localizable.strings.
 
 By default, the framework will fetch the localizable string from mainBundle. You can implement bundleForStrings in owner to change it.
+
+### Should I write a custom base class from FlexBaseVC for my project?
+Yes, I recommend it. Although FlexBaseVC works well in most case, you may need some custom behaviour like different safe area for iPhoneX, custom keyboard toolbar etc. 
+
+
