@@ -16,3 +16,10 @@ In most case you should use FlexBaseVC or FlexBaseTableCell. But you should use 
 ### FlexFrameView
 If you want to add xml layout view to traditional view, FlexFrameView is good for you. This class doesn't use flexbox layout. Instead it maintain a flexbox child view and give you an easy interface.
 
+### FlexCustomBaseView
+This class is designed for writing custom views with layout file. You should derive class from it and override getFlexName & onInit, create xml layout file and other extension. Then you can use this custom class in layout file.
+
+### FlexContainerView
+You should use it as parent if you want to add or delete views dynamically. After add or delete subviews, you should call markDirty.
+
+
