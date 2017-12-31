@@ -48,9 +48,10 @@ Then you can use your custom view.
 * In layout file, change number value with * prefix. like:
 ```xml
   <UILabel attr="fontSize: *16"/>
-  The final font size will be 16*factor+offset
 ```
+  The final font size will be 16*factor+offset
 * If your string should start with *， you should use ** instead of *.
+Thanks for 青柠.
 
 
 
