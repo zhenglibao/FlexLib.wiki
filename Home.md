@@ -10,6 +10,10 @@
 
 [FlexLib Classes](https://github.com/zhenglibao/FlexLib/wiki/FlexLib-Classes)
 
+[Advanced: create reusable view component](https://github.com/zhenglibao/FlexLib/wiki/Create-reusable-view-using-xml-layout-file)
+
 [Layout Attributes](https://github.com/zhenglibao/FlexLib/wiki/Layout-Attributes)
 
 [View Attributes](https://github.com/zhenglibao/FlexLib/wiki/View-Attributes)
+
+
