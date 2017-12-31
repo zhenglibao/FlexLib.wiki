@@ -42,6 +42,15 @@ Of course you can. But your custom view class must conform with the following ru
 * You can extend view attributes with FLEXSET macro, then you can set the attribute in xml file.
 Then you can use your custom view.
 
+### How to scale font size for different screen?
+
+* Call FlexSetScale(factor,offset) to set factor and offset
+* In layout file, change number value with * prefix. like:
+```xml
+  <UILabel attr="fontSize: *16"/>
+  The final font size will be 16*factor+offset
+```
+* If your string should start with *， you should use ** instead of *.
 
 
 
