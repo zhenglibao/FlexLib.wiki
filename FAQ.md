@@ -52,6 +52,7 @@ Then you can use your custom view.
   The final font size will be 16*factor+offset
 * If your string should start with *， you should use ** instead of *.
 Thanks for 青柠.
+* Both view attribute and layout attribute support scale the number.
 
 ### The source attribute of UIImageView support network image?
 
