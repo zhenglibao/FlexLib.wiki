@@ -53,6 +53,11 @@ Then you can use your custom view.
 * If your string should start with *， you should use ** instead of *.
 Thanks for 青柠.
 
+### The source attribute of UIImageView support network image?
+
+No. Support network image will need network framework. It will make this framework overstaffed.
+You can use FLEXSET macro to extend the attribute of UIImageView if you really need it.
+
 
 
 
