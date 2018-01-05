@@ -162,3 +162,8 @@
 * translucent: boolean
 
 
+## UIToolbar attributes:
+* barStyle: enumeration -- default / black /opaque /translucent
+* translucent: boolean
+* tintColor: color
+* barTintColor: color
