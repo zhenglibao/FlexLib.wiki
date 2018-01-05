@@ -93,10 +93,6 @@
 * style: enumeration -- whiteLarge / white /gray
 * color: color
 
-## UIActivityIndicatorView attributes:
-* style: enumeration -- whiteLarge / white /gray
-* color: color
-
 ## UIDatePicker attributes:
 * pickerMode: enumeration -- time / date / dateTime / countDownTimer
 
@@ -165,8 +161,4 @@
 * barStyle: enumeration -- default / black /opaque /translucent
 * translucent: boolean
 
-## UIActivityIndicatorView attributes:
-* barStyle: enumeration -- default / black /opaque /translucent
-* translucent: boolean
-* tintColor: color
-* barTintColor: color
+
