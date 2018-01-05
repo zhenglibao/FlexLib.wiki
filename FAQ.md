@@ -42,6 +42,9 @@ Of course you can. But your custom view class must conform with the following ru
 * You can extend view attributes with FLEXSET macro, then you can set the attribute in xml file.
 Then you can use your custom view.
 
+### Is there a way to call the specific initWith... method  during for the view in xml?
+Yes. You should override the createView:Name: method in the owner like ViewCtronller, TabelCell,...
+
 ### How to scale font size for different screen?
 
 * Call FlexSetScale(factor,offset) to set factor and offset
@@ -58,6 +61,7 @@ Thanks for 青柠.
 
 No. Support network image will need network framework. It will make this framework overstaffed.
 You can use FLEXSET macro to extend the attribute of UIImageView if you really need it.
+
 
 
 
