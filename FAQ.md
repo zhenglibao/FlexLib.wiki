@@ -1,3 +1,10 @@
+### I make pod install, but FlexLib is very old version.
+You should update your pod repository:
+```ruby
+pod update FlexLib
+```
+
+
 ### Cmd+R or Cmd+D not work
 
 Please check your simulator setting:
