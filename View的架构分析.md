@@ -13,11 +13,11 @@
 
 屏幕截图如下:
 
-[运行效果](https://raw.githubusercontent.com/zhenglibao/FlexLib/master/Doc/res/archishot.png)
+![运行效果](https://raw.githubusercontent.com/zhenglibao/FlexLib/master/Doc/res/archishot.png)
 
 视图树：
 
-[视图树](https://raw.githubusercontent.com/zhenglibao/FlexLib/master/Doc/res/viewtree.png)
+![视图树](https://raw.githubusercontent.com/zhenglibao/FlexLib/master/Doc/res/viewtree.png)
 
 从上面两张图可以看出，xml中最外面的view并不是ViewController的view，在外层还有2个附加的view：
 * FlexRootView: 这是任何xml布局文件的view的根节点，负责对布局文件中的所有子view进行布局
