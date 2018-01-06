@@ -17,3 +17,5 @@
 
 然后你就可以方便的使用vscode来编辑布局文件了 😀
 
+编辑时智能提示效果如下：
+![智能提示效果](https://raw.githubusercontent.com/zhenglibao/FlexLib/master/Doc/res/intellisense.gif)
