@@ -1,5 +1,5 @@
 ### FlexScrollView
-It's replacement for UIScrollView. The main goal is to calculate the content size automatically.
+It's replacement for UIScrollView. The main goal is to calculate the content size automatically. The layout will change automatically when change subview's text, hidden, attributedText. Otherwise you need call markDirty if you change other view attribute. 
 
 ### FlexTouchView & FlexTouchMaskView
 It's replacement for UIButton. You can still use UIButton, but FlexTouchView is more powerful.
