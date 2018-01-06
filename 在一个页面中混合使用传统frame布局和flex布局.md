@@ -15,6 +15,10 @@ _table.tableHeaderView = header;
 
 FlexFrameView本身使用传统frame方式，在其内部维护一个使用flexbox方式布局的view，如果修改了xml中view的属性导致其大小发生变化，则需要通过onFrameChange来监听。
 
+flexibleWidth和flexibleHeight如果为YES，则表示其高度和宽度均由空间自身决定，也就是无需设置其宽度和高度
+如果两者为NO，则表示使用固定大小，这种情况下需要指定对应的宽度和高度
+
+
 ## 在xml中使用自定义的view，view的内部使用传统frame方式布局
 
 这种情况无需特殊处理，直接在xml中像使用其他view一样使用即可。
