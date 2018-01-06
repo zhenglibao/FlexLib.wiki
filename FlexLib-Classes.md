@@ -2,10 +2,11 @@
 It's replacement for UIScrollView. The main goal is to calculate the content size automatically. The layout will change automatically when change subview's text, hidden, attributedText. Otherwise you need call markDirty if you change other view attribute. 
 
 ### FlexTouchView & FlexTouchMaskView
-It's replacement for UIButton. You can still use UIButton, but FlexTouchView is more powerful.
+It's replacement for UIButton. You can still use UIButton, but FlexTouchView is more powerful. 
+You can set underlayColor & activeOpacity to change the appearance when pressed. 
 
 ### FlexTextView
-It's replacement for UITextView. This control will adjust it's frame when input new text.
+It's replacement for UITextView. This control will adjust it's frame when input new text. You can set minHeight & maxHeight to limit its height.
 
 ### FlexModalView
 By default, FlexModalView instance will hide after initial. You can call showModalInView to display it and hideModal to hide it.
