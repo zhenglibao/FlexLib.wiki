@@ -16,7 +16,7 @@
 
 [Advanced: create reusable view component](https://github.com/zhenglibao/FlexLib/wiki/Create-reusable-view-using-xml-layout-file)
 
-[在一个页面中混合使用传统frame布局和flex布局](https://github.com/zhenglibao/FlexLib/wiki/%E6%B7%B7%E5%90%88%E4%BD%BF%E7%94%A8%E4%BC%A0%E7%BB%9Fframe%E5%B8%83%E5%B1%80%E5%92%8Cflex%E5%B8%83%E5%B1%80)
+[在一个页面中混合使用传统frame布局和flex布局](https://github.com/zhenglibao/FlexLib/wiki/%E5%9C%A8%E4%B8%80%E4%B8%AA%E9%A1%B5%E9%9D%A2%E4%B8%AD%E6%B7%B7%E5%90%88%E4%BD%BF%E7%94%A8%E4%BC%A0%E7%BB%9Fframe%E5%B8%83%E5%B1%80%E5%92%8Cflex%E5%B8%83%E5%B1%80)
 
 [Layout Attributes](https://github.com/zhenglibao/FlexLib/wiki/Layout-Attributes)
 
