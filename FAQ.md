@@ -70,7 +70,7 @@ No. Support network image will need network framework. It will make this framewo
 You can use FLEXSET macro to extend the attribute of UIImageView if you really need it.
 
 ### In the view controller the frame of the top view in xml is wrong. 
-First, FlexLib expect the view of view controller is full screen. Then FlexBaseVC adjust the frame of FlexRootView by getSafeArea to the right region. If the view of view controller is not full screen, you will need override the getSafeArea to adjust the frame of FlexRootView. Please see the [wiki](https://github.com/zhenglibao/FlexLib/wiki/View%E7%9A%84%E6%9E%B6%E6%9E%84%E5%88%86%E6%9E%90) to get more information.
+First, FlexLib expect the view of view controller is full screen. Then FlexBaseVC adjust the frame of FlexRootView by getSafeArea to the right region. If the view of view controller is not full screen, you will need to override the getSafeArea to adjust the frame of FlexRootView. Please see the [wiki](https://github.com/zhenglibao/FlexLib/wiki/View%E7%9A%84%E6%9E%B6%E6%9E%84%E5%88%86%E6%9E%90) to get more information.
 
 
 
