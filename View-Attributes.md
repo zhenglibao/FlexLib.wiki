@@ -27,6 +27,45 @@
 * tintColor: color
 * stickTop: boolean
 
+新增：
+* shadowOpacity: number
+* layerBounds: number group (4)
+* layerPosition: number group (2)
+* layerZPosition: number
+* layerAnchorPoint: number group (2)
+* layerAnchorPointZ: number
+* layerFrame: number group (4)
+* layerHidden: boolean
+* layerDoubleSided: boolean
+* layerGeometryFlipped: boolean
+* layerMasksToBounds: boolean
+* layerContentsRect: number group (4)
+* layerContentsGravity: string
+* layerContentsScale: number
+* layerContentsCenter: number group (4)
+* layerContentsFormat: string
+* layerMinificationFilter: string
+* layerMagnificationFiltery: string
+* layerMinificationFilterBias: number
+* layerOpaque: boolean
+* layerNeedsDisplayOnBoundsChange:boolean
+* layerDrawsAsynchronously: boolean
+* layerAllowsEdgeAntialiasing: boolean
+* layerBackgroundColor: color
+* layerCornerRadius: number
+* layerOpacity: number
+* allowsGroupOpacity: boolean
+* shouldRasterize: boolean
+* rasterizationScale: number
+* layerName: string
+* userInteractionEnabled:boolean
+* contentScaleFactor: number
+* multipleTouchEnabled: boolean
+* exclusiveTouch: boolean
+* autoresizesSubviews: boolean
+* opaque: boolean
+* clearsContextBeforeDrawing: boolean
+
 ## FlexTouchView attributes:
 * underlayColor: color
 * activeOpacity: number (0~1)
