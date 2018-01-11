@@ -23,4 +23,6 @@ This class is designed for writing custom views with layout file. You should der
 ### FlexContainerView
 You should use it as parent if you want to add or delete views dynamically. After add or delete subviews, you should call markDirty.
 
+### FlexCollectionView
+It's almost same as UICollectionView. The only difference is init method. This class override init method to make it available in xml file.
 
