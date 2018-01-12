@@ -112,7 +112,7 @@
 
 ## UITextField attributes:
 * text: string
-* placeHolder: string
+* placeholder: string
 * fontSize: number
 * color: color
 * textAlign: enumeration -- left / center / right / justified /natural
