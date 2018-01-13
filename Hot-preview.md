@@ -39,6 +39,7 @@ There are three ways to do it:
 
 3. In preview setting page, turn on 'Online load resource'. Then all the layout will be loaded by HTTP Protocol. You can reopen the current page to refresh it. This will works well even your page need some network request.
 
+**Notice: Cmd+R should be pressed on simulator when view controller is shown, not in XCode. The base url will be used to concate the resource url. For example, if the base url is 'http://ip:port/abc/' and you want to access flex resource 'TestVC', then your final url will be 'http://ip:port/abc/TestVC.xml'**
 
 
 
