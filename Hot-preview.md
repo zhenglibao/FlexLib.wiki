@@ -1,0 +1,44 @@
+## setup environment
+
+* call FlexRestorePreviewSetting when app start.
+
+```objective-c
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
+{
+    FlexRestorePreviewSetting();
+    
+    // any other initiation ...
+    return YES;   
+}
+```
+This function will do nothing for product version.
+
+* start HTTP Server on your mac.
+
+Enter your project directory in terminal, then
+
+```shell
+python -m SimpleHTTPServer 8000              #for python 2.x
+python -m http.server 8000                   #for python 3.x
+```
+
+* set preview base url
+
+Open preview setting page, you can use one of the following ways:
+1. press Command+D when any sub class of FlexBaseVC appear. This is simplest way but only available in DEBUG mode.
+2. call FlexSetPreviewVC::presentInVC in your app to open this page.
+
+Then you can set the preview base url.
+
+## Preview your modification for xml layout
+
+There are three ways to do it:
+1. press Control+E when sub class of FlexBaseVC appear. This will open 'Online Flex Explorer', then you can navigate and view your xml layout by HTTP Protocol.  You can also call FlexHttpVC::presentInVC to make it available.
+
+2. press Command+R when your view controller appears. This will reload your view controller layout but not call your any initiation methods like viewDidLoad.
+
+3. In preview setting page, turn on 'Online load resource'. Then all the layout will be loaded by HTTP Protocol. You can reopen the current page to refresh it. This will works well even your page need some network request.
+
+
+
+
