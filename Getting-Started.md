@@ -19,7 +19,7 @@ Maybe you will get error when pod install. If so you will need to update your lo
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 
-<UIView layout="flex:1,justifyContent:center,alignItems:center" attr="bgColor">
+<UIView layout="flex:1,justifyContent:center,alignItems:center" attr="bgColor:white">
   <UIView name="_test" onPress="onPressTest" layout="width:40,height:40" attr="bgColor:lightGray"/>
 </UIView>
 ```
