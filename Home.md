@@ -27,9 +27,7 @@
 [Tutorial 5: Create reusable view using xml layout file](https://github.com/zhenglibao/FlexLib/wiki/Tutorial-5:-Create-reusable-view-using-xml-layout-file)
 
 ---
-
 ## [Hot Preview](https://github.com/zhenglibao/FlexLib/wiki/Hot-preview)
-
 ---
 
 ## Reference
