@@ -1,3 +1,9 @@
+### FlexBaseVC
+It's base class for View Controller. For different device, you can override getSafeArea to provide different area.
+
+### FlexBaseTableCell
+It's base class for table cell. The owner of cell layout is subclass of FlexBaseTableCell. You can bind variable or event. 
+
 ### FlexScrollView
 It's replacement for UIScrollView. The main goal is to calculate the content size automatically. The layout will change automatically when change subview's text, hidden, attributedText. Otherwise you need call markDirty if you change other view attribute. 
 
@@ -25,4 +31,16 @@ You should use it as parent if you want to add or delete views dynamically. Afte
 
 ### FlexCollectionView
 It's almost same as UICollectionView. The only difference is init method. This class override init method to make it available in xml file.
+
+### FlexHttpVC
+You can open it to navigate the xml layouts by HTTP Protocol.
+
+### FlexLayoutViewerVC
+You can browse all xml layouts in app bundle.
+
+### FlexSetPreviewVC
+You can change preview setting with this view controller.
+
+
+
 
