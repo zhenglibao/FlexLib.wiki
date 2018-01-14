@@ -39,7 +39,12 @@ There are three ways to do it:
 
 3. In preview setting page, turn on 'Online load resource'. Then all the layout will be loaded by HTTP Protocol. You can reopen the current page to refresh it. This will works well even your page need some network request.
 
-**Notice: Cmd+R should be pressed on simulator when view controller is shown, not in XCode. The base url will be used to concate the resource url. For example, if the base url is 'http://ip:port/abc/' and you want to access flex resource 'TestVC', then your final url will be 'http://ip:port/abc/TestVC.xml'**
+**Notice: All the shortcuts should be pressed on simulator when view controller is shown, not in XCode.**
+
+## About directory index
+On the preview setting page, you can create directory index. This will traverse all the folders to extract the xml layouts. After this, the framework can easily find the layout by name. Otherwise, the framework will load the layout from the preview base url + 'flexname.xml'.
+
+
 
 
 
