@@ -31,9 +31,9 @@
 
 去除控件前缀将自动替换成完整的组件，如
 
-label   ===>  <UILabel name="" layout="" attr=""/>
+label   ===>  "<UILabel name="" layout="" attr=""/>"
 
-textview ===>  <FlexTextView name="" layout="" attr="fontSize:14,color:black,textAlign:left"/>
+textview ===>  "<FlexTextView name="" layout="" attr="fontSize:14,color:black,textAlign:left"/>"
 
 其他提示的内容将直接等效于所提示的内容，如
 
