@@ -22,9 +22,10 @@
 
 
 ## 如何在xcode中方便使用vscode打开
-打开Finder，选择一个xml文件，右击选择“显示简介”，在弹出的面板中的“打开方式”中选择Visual Studio Code，然后点击“全部更改”，关闭窗口。
+* 打开Finder，选择一个xml文件，右击选择“显示简介”，在弹出的面板中的“打开方式”中选择Visual Studio Code，然后点击“全部更改”，关闭窗口。
+* 在XCode中右击文件，选择“Open With External Editor”即可打开
+* 在Xcode中绑定快捷键，进入Preference，选择Key Bindings，在Filter中输入open，然后选择Open With External Editor，点击右侧的key，输入快捷键，比如Alt+V
 
-在XCode中右击文件，选择“Open With External Editor”即可打开，同时也可以在Preferences中绑定快捷键。
 
 
 ## 智能提示约定
