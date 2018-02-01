@@ -24,6 +24,7 @@
 * tag: number
 * hidden: boolean
 * clipsToBounds: boolean
+* masksToBounds: boolean
 * tintColor: color
 * stickTop: boolean
 
@@ -119,6 +120,17 @@
 * boderStyle: enumeration -- none / line / bezel /roundRect
 * interactEnable: boolean
 * adjustFontSize: boolean
+* autocapitalizationType: enumeration -- none/words/sentences/allCharacters
+* autocorrectionType: enumeration -- default/no/yes
+* spellCheckingType: enumeration -- default/no/yes
+* secureTextEntry: boolean
+* keyboardType: enumeration -- default/asciiCapable/numberAndPunct/url/numberPad/phonePad/namePhonePad/emailAddress/decimalPad/twitter/webSearch/asciiCapableNumberPad
+* keyboardAppearance: enumeration -- default/dark/light/alert
+* returnKeyType: enumeration -- default/go/google/join/next/route/search/send/yahoo/done/emergencyCall/continue
+* clearButtonMode: enumeration -- never/whileEditing/unlessEditing/always
+* enablesReturnKeyAutomatically: boolean
+* leftViewMode: enumeration -- never/whileEditing/unlessEditing/always
+* leftViewMode: enumeration -- never/whileEditing/unlessEditing/always
 
 ## UITextView attributes:
 * text: string
@@ -127,6 +139,14 @@
 * textAlign: enumeration -- left / center / right / justified /natural
 * editable: boolean
 * selectable: boolean
+* autocapitalizationType: enumeration -- none/words/sentences/allCharacters
+* autocorrectionType: enumeration -- default/no/yes
+* spellCheckingType: enumeration -- default/no/yes
+* secureTextEntry: boolean
+* keyboardType: enumeration -- default/asciiCapable/numberAndPunct/url/numberPad/phonePad/namePhonePad/emailAddress/decimalPad/twitter/webSearch/asciiCapableNumberPad
+* keyboardAppearance: enumeration -- default/dark/light/alert
+* returnKeyType: enumeration -- default/go/google/join/next/route/search/send/yahoo/done/emergencyCall/continue
+* enablesReturnKeyAutomatically: boolean
 
 ## UIActivityIndicatorView attributes:
 * style: enumeration -- whiteLarge / white /gray
