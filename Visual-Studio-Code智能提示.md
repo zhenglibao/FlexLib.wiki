@@ -8,10 +8,19 @@
 
 * Code -> 首选项 -> 设置 , 在打开的用户设置中添加如下内容
 ```json
-"editor.quickSuggestions": {
+{
+  .......
+  //////////////////////
+  // 要增加的内容
+  "editor.quickSuggestions": {
     "other": true,
     "comments": true,
     "strings": true
+ },
+ //建议增加下面这行，可以屏蔽自带的html提示
+ "emmet.showExpandedAbbreviation": "never", 
+ /////////////////////
+ ......
 }
 ```
 
