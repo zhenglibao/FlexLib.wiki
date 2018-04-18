@@ -9,7 +9,7 @@
 
 [Flexbox Introduction & performance (in Chinese)](https://juejin.im/post/5a33a6926fb9a045104a8d3c)
 
-[Flexbox —— Yoga implemention](https://facebook.github.io/yoga/docs/getting-started/)
+[Flexbox —— Yoga implemention](https://yogalayout.com/docs/)
 
 ---
 
