@@ -1,3 +1,8 @@
+### How to get the frame of view?
+The frame of view will be CRectZero after xml loaded (like UIViewController::viewDidLoad). The frame will be available after FlexRootView::layoutSubViews. You can get notification of layout by observing FLEXDIDLAYOUT in NSNotificationCenter.
+
+Do not use FlexRootView::onDidLayout block, it's designed for internal usage.
+
 ### I make pod install, but FlexLib is very old version.
 You should update your pod repository:
 ```ruby
