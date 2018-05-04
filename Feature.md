@@ -1,17 +1,12 @@
-* layout based on xml format
-* auto variable binding
-* onPress event binding
-* support layout attribute (padding/margin/width/...)
-* support view attribute (eg: bgColor/fontSize/...)
-* support reference predefined style
-* view attributes extensible
-* support modal view
-* table cell height calculation
-* support iPhoneX perfectly
-* support hot preview
-* auto adjust view to avoid keyboard
-* keyboard toolbar to switch input field
-* cache support for release mode
-* support Swift project
-* view all layouts in one page (Control+V)
-* multi-language support
+* 使用xml文件来创建界面布局
+* 自动管理Scrollview的ContentSize
+* 自动计算table cell的高度
+* 支持iPhone X界面适配
+* 支持界面热更新和实时预览
+* 支持扩展视图属性
+* ViewController支持自动躲避键盘遮挡
+* 兼容Swift工程
+* Release模式下支持缓存机制
+* 布局文件支持国际化
+* 支持根据屏幕对字体大小等进行缩放
+
