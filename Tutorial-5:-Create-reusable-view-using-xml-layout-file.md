@@ -19,8 +19,8 @@ In this tutorial I will create a reusable view AttachmentView and use it.
 @implementation AttachmentView
 // here, you can do some extra initialization
 -(void)onInit{
-    self.flexibleWidth = NO;
-    self.flexibleHeight = YES;
+    _flexibleWidth = NO;
+    _flexibleHeight = YES;
 }
 -(void)removeCell:(UIGestureRecognizer*)sender
 {
