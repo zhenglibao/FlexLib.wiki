@@ -67,6 +67,9 @@
 * opaque: boolean
 * clearsContextBeforeDrawing: boolean
 
+//1.8.2增加font
+* font: fontname|number        (fontname也可以是bold或者italic),想使用该属性的类必须实现setFont:方法
+
 ## FlexTouchView attributes:
 * underlayColor: color
 * activeOpacity: number (0~1)
@@ -74,6 +77,11 @@
 ## FlexScrollView attributes:
 * horzScroll: boolean
 * vertScroll: boolean
+
+//1.8.2增加
+## FlexTextView attributes
+* placeholder: string
+* placeholderColor: color
 
 ## UILabel attributes:
 * text: string
@@ -86,6 +94,13 @@
 * textAlign: enumeration -- left / center / right / justified / natural
 * interactEnable: boolean
 * adjustFontSize: boolean
+
+//1.8.2增加
+* lineSpacing: number
+* paragraphSpacing: number
+* firstLineHeadIndent: number
+* headIndent: number
+* tailIndent: number
 
 ## UIControl attributes:
 * enabled: boolean
