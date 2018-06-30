@@ -60,7 +60,7 @@ baseline:基线对齐
 
 ### 6.alignSelf: 该属性作用在子控件上，前边的其他属性作用在父元素上，取值与alignItems完全一样
 
-### 7. position: 定位方式，默认为relative，表示使用流失布局，也可以改为absolute，表示绝对定位方式，需要指定该元素的坐标
+### 7. position: 定位方式，默认为relative，表示使用流式布局，也可以改为absolute，表示绝对定位方式，需要指定该元素的坐标
 
 
 
