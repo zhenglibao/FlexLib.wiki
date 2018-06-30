@@ -43,10 +43,10 @@ space-around: 分散对齐
 
 ![分散对齐](https://user-gold-cdn.xitu.io/2017/12/25/1608d27526597add?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
 
-### 4.alignItems: 控制垂直于主轴方向上的对齐方式，该属性在只有一行内容时生效（多行时alignContent生效），默认为flex-start
+### 4.alignItems: 控制垂直于主轴方向上的对齐方式，该属性在只有一行内容时生效（多行时alignContent生效），默认为stretch
 
 flex-start， center， flex-end，space-between, space-around与justifyContent中的保持一致
-stretch:拉伸方式
+stretch:拉伸方式，比如父窗口纵向排列的话，相当于所有子元素宽度自动为100%
 
 ![stretch](https://user-gold-cdn.xitu.io/2017/12/25/1608d27529552a7b?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
 
