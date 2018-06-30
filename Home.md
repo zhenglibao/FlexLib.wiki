@@ -7,6 +7,8 @@
 
 [VSCode智能提示](https://github.com/zhenglibao/FlexLib/wiki/Visual-Studio-Code%E6%99%BA%E8%83%BD%E6%8F%90%E7%A4%BA)
 
+[Flexbox属性图解说明](https://github.com/zhenglibao/FlexLib/wiki/Flexbox%E5%B1%9E%E6%80%A7%E5%9B%BE%E8%A7%A3%E8%AF%B4%E6%98%8E)
+
 [Flexbox Introduction & performance (in Chinese)](https://juejin.im/post/5a33a6926fb9a045104a8d3c)
 
 [Flexbox —— Yoga implemention](https://facebook.github.io/yoga/docs)
