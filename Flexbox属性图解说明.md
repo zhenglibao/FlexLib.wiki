@@ -43,7 +43,7 @@
 
 ![分散对齐](https://user-gold-cdn.xitu.io/2017/12/25/1608d27526597add?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
 
-# 4.alignItems: 控制垂直于主轴方向上的对齐方式，该属性在只有一行内容时生效（多行时alignContent生效），默认为auto
+# 4.alignItems: 控制垂直于主轴方向上的对齐方式，该属性在只有一行内容时生效（多行时alignContent生效），默认为flex-start
 
 ###  flex-start， center， flex-end，space-between, space-around与justifyContent中的保持一致
 ### stretch:拉伸方式
@@ -52,7 +52,7 @@
 
 ### baseline:基线对齐
 
-# 5.alignContent: 控制垂直于主轴方向上的对齐方式，该属性在有多行内容时生效（单行时alignItems生效），默认为auto，所有属性值与alignItems一致
+# 5.alignContent: 控制垂直于主轴方向上的对齐方式，该属性在有多行内容时生效（单行时alignItems生效），默认为flex-start，所有属性值与alignItems一致
 
 # 6.alignSelf: 该属性作用在子控件上，前边的其他属性作用在父元素上，取值与alignItems完全一样
 
