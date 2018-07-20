@@ -27,7 +27,7 @@ This demo is small but there are some knowledge you should know.
 
 * Any UIView descendant in app will be available in xml layout.
 * Every element support four xml attribute: name, onPress, layout, attr. 
-  - The element with 'name' will be binded to the variable in owner.
+  - The element with 'name' will be binded to the variable in owner. Warning: It may cause memory leak if the name not exist in owner but declared for the element.
   - 'onPress' will be binded to the method in owner.
   - 'layout' support all the yoga-flexbox attributes like width, margin, padding, flexDirection, ...
   - 'attr' support the view attribute like bgColor, fontSize, color, ...
