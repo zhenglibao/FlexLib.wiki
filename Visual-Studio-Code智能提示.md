@@ -6,6 +6,7 @@
 [https://raw.githubusercontent.com/zhenglibao/FlexLib/master/Doc/res/vscode-xml.json](https://raw.githubusercontent.com/zhenglibao/FlexLib/master/Doc/res/vscode-xml.json)
 
 * 进入 "Code -> 首选项 -> 设置" , 在打开的用户设置中添加如下内容
+(注意：对于某些版本的VSCode，可能弹出的是一个窗口界面，则点击右上角的"..."按钮，打开json设置页面)
 ```json
 {
   .......
