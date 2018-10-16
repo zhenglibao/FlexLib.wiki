@@ -126,6 +126,8 @@
 * pageEnabled: boolean
 * scrollEnabled: boolean
 * bounces: boolean
+* alwaysBounceVertical: boolean       // from 1.9.3
+* alwaysBounceHorizontal: boolean     // from 1.9.3
 * indicatorStyle: enumeration -- default / black /white
 
 ## UITextField attributes:
