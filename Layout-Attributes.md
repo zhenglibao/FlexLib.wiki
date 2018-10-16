@@ -1,6 +1,6 @@
 ## There are three basic type attributes:
 * enumeration:  the value can be one of the list
-* layout value: the value can be number or percentage
+* layout value: the value can be number or percentage, or none to remove, or auto
 * number value: the value must be number
 * @ is special attribute, the value should be filename/stylename. It can be used to reference style in other style file.
 
@@ -42,7 +42,7 @@
 * bottom
 * start
 * end
-* margin
+* margin            支持设置一个值和四个值两种格式，如果设置4个值，格式为   左/上/右/下       // from 1.9.3
 * marginLeft
 * marginTop
 * marginRight
@@ -59,4 +59,4 @@
 * paddingEnd
 * paddingHorizontal
 * paddingVertical
-* padding
+* padding           支持设置一个值和四个值两种格式，如果设置4个值，格式为   左/上/右/下     // from 1.9.3
