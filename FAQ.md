@@ -1,4 +1,4 @@
-### How to get the frame of view?
+### Why the frame of view is CRect(0,0,0,0) ?
 The frame of view will be CRectZero after xml loaded (like UIViewController::viewDidLoad). The frame will be available after FlexRootView::layoutSubViews. You can get notification of layout by observing FLEXDIDLAYOUT in NSNotificationCenter.
 
 Do not use FlexRootView::onDidLayout block, it's designed for internal usage.
