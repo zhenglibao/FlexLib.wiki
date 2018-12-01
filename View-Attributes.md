@@ -105,8 +105,8 @@
 * tailIndent: number
 
 //2.1.0增加Text和Image两种子元素，用来支持富文本，可以设置的属性包括：name, onPress, attr
-    Text的属性包括:
-         text: string
+    + Text的属性包括:
+        + text: string
          font: fontname|fontsize
          fontSize: number
          color: color
