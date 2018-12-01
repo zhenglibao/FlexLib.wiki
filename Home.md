@@ -30,6 +30,8 @@
 
 [Tutorial 5: Create reusable view using xml layout file](https://github.com/zhenglibao/FlexLib/wiki/Tutorial-5:-Create-reusable-view-using-xml-layout-file)
 
+[Tutorial 6: 创建UILabel富文本](https://github.com/zhenglibao/FlexLib/wiki/%E5%AF%B9UILabel%E6%B7%BB%E5%8A%A0%E5%AF%8C%E6%96%87%E6%9C%AC%E5%85%83%E7%B4%A0)
+
 ---
 ## [Hot Preview](https://github.com/zhenglibao/FlexLib/wiki/Hot-preview)
 ---
