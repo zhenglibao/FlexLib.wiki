@@ -19,3 +19,17 @@ Text和Image支持name, onPress, attr三种属性，不支持layout属性
 [attrLabel updateAttributeText];   //重建attributedText属性
 [attrLabel markDirty];             //更新布局
 ```
+
+# 响应事件获取点击信息
+ 首先onPress后面的selector参数需要包含冒号，当点击事件发生时将会给方法传递FlexClickRange类型的参数，可以据此获取点击信息，然后在响应方法中实现如下：
+```objective-c
+-(void)tapText:(FlexClickRange*)click
+{
+    NSString* txt = [attrLabel.text substringWithRange:click.range];
+    UIAlertView *alertview = [[UIAlertView alloc] initWithTitle:@"点击了" message:txt delegate:self cancelButtonTitle:nil otherButtonTitles:@"好的", nil];
+    [alertview show];
+}
+```
+
+具体的例子可以参考demo中的TestScrollView页面
+
