@@ -30,6 +30,7 @@
 * aspectRatio
 
 ## Layout value attributes:
+* flexBasis
 * width
 * height
 * minWidth
@@ -42,7 +43,7 @@
 * bottom
 * start
 * end
-* margin            支持设置一个值和四个值两种格式，如果设置4个值，格式为   左/上/右/下       // from 1.9.3
+* margin            支持设置一个值和四个值两种格式，如果设置4个值，格式为   左/上/右/下          // from 1.9.3
 * marginLeft
 * marginTop
 * marginRight
@@ -59,4 +60,4 @@
 * paddingEnd
 * paddingHorizontal
 * paddingVertical
-* padding           支持设置一个值和四个值两种格式，如果设置4个值，格式为   左/上/右/下     // from 1.9.3
+* padding           支持设置一个值和四个值两种格式，如果设置4个值，格式为   左/上/右/下        // from 1.9.3
