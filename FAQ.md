@@ -8,16 +8,6 @@ You should update your pod repository:
 ```ruby
 pod update FlexLib
 ```
-
-### 'pod update' report the following error:
-[!] The platform of the target `FlexLib_Example` (iOS 9.3) is not compatible with `Yoga (1.8.0)`, which does not support `ios`.
-
-It's because Yoga(1.8.0) not support iOS. You can lock Yoga version in Podfile:
-```ruby
-pod 'Yoga', '1.6.0'
-```
-
-
 ### Cmd+R or Cmd+D not work
 
 Please check your simulator setting:
