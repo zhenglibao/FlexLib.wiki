@@ -26,6 +26,9 @@ If you want to add xml layout view to traditional view, FlexFrameView is good fo
 ### FlexCustomBaseView
 This class is designed for writing custom views with layout file. You should derive class from it and override getFlexName & onInit, create xml layout file and other extension. Then you can use this custom class in layout file.
 
+### FlexXmlBaseView
+与FlexCustomBaseView一样，该类也用来制作自定义的组件，所不同的是FlexXmlBaseView的派生类只能使用在xml中，其优点是与FlexCustomBaseView相比，FlexXmlBaseView具有更少的视图层级
+
 ### FlexContainerView
 You should use it as parent if you want to add or delete views dynamically. After add or delete subviews, you should call markDirty.
 
