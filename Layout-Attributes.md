@@ -30,9 +30,12 @@
 * aspectRatio
 
 ## Layout value attributes:
+// flexBasis、width和height除了可以设置数值、百分比类型外，还可以设置为auto来恢复为默认值
 * flexBasis
-* width
+* width      
 * height
+
+//以下值除了可以设置数值、百分比外，还可以设置为none来取消恢复为默认设置
 * minWidth
 * minHeight
 * maxWidth
