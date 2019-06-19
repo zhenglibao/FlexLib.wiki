@@ -71,3 +71,6 @@ Actually, there is no difference than view controller layout except that it will
 ```
 
 That's all.
+
+# 注意：
+如果xml中最外层的view设置了flex：1属性，则表示匹配父窗口大小，此时将不能正确计算cell的高度，一定要将xml最外层的view设置为由内容撑开。
