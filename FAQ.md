@@ -1,3 +1,6 @@
+### 为什么xml已经修改，但是界面还是旧的？
+这种情况会发生在release打包的情况下，原因是为了加快产品模式下加载界面的速度，在产品模式下（release下）是有二进制缓存的，并不是每次都去解析xml。解决方法：重新打包前修改工程的build号
+
 ### Why the frame of view is CRect(0,0,0,0) ?
 The frame of view will be CRectZero after xml loaded (like UIViewController::viewDidLoad). The frame will be available after FlexRootView::layoutSubViews. You can get notification of layout by observing FLEXDIDLAYOUT in NSNotificationCenter.
 
