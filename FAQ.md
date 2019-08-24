@@ -5,7 +5,7 @@
 默认情况下flexlib会在mainBundle中去加载xml，你可以重写owner的bundleForRes方法来指定从哪个bundle加载xml。另外你可以通过FlexSetLoadFunc设置自定义的加载方法，缺点是该方法是一个全局方法，需要考虑的情况会比较多。
 
 ### 编译时报错找不到符号std::basic_string等怎么办？
-需要添加c++的库，libc++.tbd
+需要添加c++的库，在build phase下添加libc++.tbd
 
 ### Why the frame of view is CRect(0,0,0,0) ?
 The frame of view will be CRectZero after xml loaded (like UIViewController::viewDidLoad). The frame will be available after FlexRootView::layoutSubViews. You can get notification of layout by observing FLEXDIDLAYOUT in NSNotificationCenter.
