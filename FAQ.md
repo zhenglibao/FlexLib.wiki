@@ -8,9 +8,12 @@
 需要添加c++的库，在build phase下添加libc++.tbd
 
 ### Why the frame of view is CRect(0,0,0,0) ?
-The frame of view will be CRectZero after xml loaded (like UIViewController::viewDidLoad). The frame will be available after FlexRootView::layoutSubViews. You can get notification of layout by observing FLEXDIDLAYOUT in NSNotificationCenter.
+xml的视图树在加载后所有view的frame都是CRectZero, 只有在系统调用了FlexRootView::layoutSubViews方法后frame才会更新成真正的值，你可以通过监听FLEXDIDLAYOUT来获得完成布局的通知
 
-Do not use FlexRootView::onDidLayout block, it's designed for internal usage.
+不要使用FlexRootView::onDidLayout，该block用于内部用途
+
+或者简单的办法，首先调用根视图的 layoutIfNeeded，然后再获取frame
+对于FlexCustomBaseView，调用sizeToFit方法来完成布局
 
 ### I make pod install, but FlexLib is very old version.
 You should update your pod repository:
