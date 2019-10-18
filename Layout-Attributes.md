@@ -20,14 +20,16 @@
 * flex
 * flexGrow
 * flexShrink
-* borderLeftWidth
+* aspectRatio 宽高比
+
+//以下各种border宽度属性仅是为了兼容flex布局，没有实际作用，如果想设置边框宽度，请使用视图属性的borderWidth、borderColor等属性
+* borderLeftWidth     
 * borderTopWidth
 * borderRightWidth
 * borderBottomWidth
 * borderStartWidth
 * borderEndWidth
 * borderWidth
-* aspectRatio
 
 ## Layout value attributes:
 // flexBasis、width和height除了可以设置数值、百分比类型外，还可以设置为auto来恢复为默认值
