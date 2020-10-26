@@ -34,7 +34,7 @@
 
 [Tutorial 6: 创建UILabel富文本](https://github.com/zhenglibao/FlexLib/wiki/%E5%AF%B9UILabel%E6%B7%BB%E5%8A%A0%E5%AF%8C%E6%96%87%E6%9C%AC%E5%85%83%E7%B4%A0)
 
-[Tutorial 7:使用样式class](https://github.com/)
+[Tutorial 7:使用样式class](https://github.com/zhenglibao/FlexLib/wiki/%E4%BD%BF%E7%94%A8%E6%A0%B7%E5%BC%8Fclass)
 
 ---
 ## [Hot Preview](https://github.com/zhenglibao/FlexLib/wiki/Hot-preview)
