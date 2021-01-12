@@ -28,7 +28,6 @@
 * clipsToBounds: boolean
 * masksToBounds: boolean
 * tintColor: color
-* stickTop: boolean
 
 新增：
 * shadowOpacity: number
