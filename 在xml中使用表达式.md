@@ -1,6 +1,6 @@
 # 使用表达式
 
-* 在要使用表达式的属性名称前添加$，比如  layout="$width: 3*(100+2)"
+* **在要使用表达式的属性名称前添加$**，比如  layout="$width: 3*(100+2)"
 * 布局属性和视图属性均支持表达式
 * 表达式中支持的符号包括 +, -, *, /, (, ), 不支持其他运算符
 * 在表达式中支持使用宏定义，包括系统预定义的宏和自定义的宏，如 layout="$width: 3*(ScreenWidth+2)"
@@ -9,7 +9,7 @@
 
 # 使用宏定义
 * 系统内置支持4个宏，包括 ScreenWidth, ScreenHeight, NavHeight, ScreenScale
-* 使用FlexRegisterMacro注册自定义宏
+* 使用FlexRegisterMacro注册自定义宏，宏名字必须使用大写或者小写英文字母，建议不要包含数字或者其他特殊字符
 
 # 例子
 
