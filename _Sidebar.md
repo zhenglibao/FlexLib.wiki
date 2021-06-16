@@ -32,6 +32,8 @@
 
 [Tutorial 7:使用样式标签class](https://github.com/zhenglibao/FlexLib/wiki/%E4%BD%BF%E7%94%A8%E6%A0%B7%E5%BC%8Fclass)
 
+[Tutorial 8:使用表达式](https://github.com/zhenglibao/FlexLib/wiki/%E5%9C%A8xml%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%A1%A8%E8%BE%BE%E5%BC%8F)
+
 ---
 ## [Hot Preview](https://github.com/zhenglibao/FlexLib/wiki/Hot-preview)
 ---
