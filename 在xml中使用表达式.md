@@ -8,6 +8,7 @@
 
 
 # 使用宏定义
+* 宏是一个具有名称，并且能够返回double数值类型的block，可以通过名称来获取该block的返回值
 * 系统内置支持4个宏，包括 ScreenWidth, ScreenHeight, NavHeight, ScreenScale
 * 使用FlexRegisterMacro注册自定义宏，宏名字必须使用大写或者小写英文字母，建议不要包含数字或者其他特殊字符
 * 如果在表达式中引用了未注册的宏定义，则将按照0处理，同时控制台会有相应的提示
