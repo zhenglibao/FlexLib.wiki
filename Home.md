@@ -17,6 +17,8 @@
 
 [XML升级检查工具](https://github.com/zhenglibao/FlexLib/wiki/XML%E5%8D%87%E7%BA%A7%E5%88%B02.3.0%E4%BB%A5%E4%B8%8A%E7%89%88%E6%9C%AC%E7%9A%84%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7)
 
+[将xml编译为flex文件](https://github.com/zhenglibao/FlexLib/wiki/%E5%B0%86xml%E6%96%87%E4%BB%B6%E7%BC%96%E8%AF%91%E4%B8%BAflex%E6%A0%BC%E5%BC%8F%E7%9A%84%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%96%87%E4%BB%B6)
+
 ---
 
 ## Tutorial
