@@ -7,8 +7,5 @@ FlexCompiler  '源文件' '目标文件'
 
 可以在对应的Target下添加自定义的Build Rule，如下：
 
-Process: Source files with name matching:      *.xml
-Using: Custom Script          选中 Run once per architecture
-脚本如下：
 ![flex](https://github.com/zhenglibao/FlexLib/assets/1912567/1139054d-dd5e-4588-b4c6-2570375574aa)
 
