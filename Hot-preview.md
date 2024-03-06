@@ -45,7 +45,7 @@ There are three ways to do it:
 ## About directory index
 On the preview setting page, you can create directory index. This will traverse all the folders to extract the xml layouts. After this, the framework can easily find the layout by name. Otherwise, the framework will load the layout from the preview base url + 'flexname.xml'.
 
-## 推荐网友开发的支持热重载的开源库
+## 推荐网友开发的支持热重载xml界面布局的开源库，
 https://github.com/zhouxing5311/FlexHotReload
 
 
