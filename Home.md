@@ -40,6 +40,8 @@
 
 [Tutorial 8:使用表达式](https://github.com/zhenglibao/FlexLib/wiki/%E5%9C%A8xml%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%A1%A8%E8%BE%BE%E5%BC%8F)
 
+[Tutorial 9:通过链式调用修改布局属性](https://github.com/zhenglibao/FlexLib/wiki/%E4%BD%BF%E7%94%A8%E9%93%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E8%AE%BE%E7%BD%AE%E5%B8%83%E5%B1%80%E5%B1%9E%E6%80%A7)
+
 ---
 ## [Hot Preview](https://github.com/zhenglibao/FlexLib/wiki/Hot-preview)
 ---
