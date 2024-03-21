@@ -1,3 +1,6 @@
+由于苹果审核问题，最新版默认将不接入在线预览功能，想使用的话需要独立接入，如
+pod 'FlexLib/preview'
+
 ## setup environment
 
 * call FlexRestorePreviewSetting when app start.
