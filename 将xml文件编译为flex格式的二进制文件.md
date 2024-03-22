@@ -9,4 +9,6 @@ FlexCompiler  '源文件' '目标文件'
 
 ![flex](https://github.com/zhenglibao/FlexLib/assets/1912567/1139054d-dd5e-4588-b4c6-2570375574aa)
 
-在Output Files下添加 $（DERIVED_FILE_DIR）/$（INPUT_FILE_BASE）.flex 
+在Output Files下添加如下配置：
+
+<img width="789" alt="image" src="https://github.com/zhenglibao/FlexLib/assets/1912567/3d57fba5-26f5-48f1-b62c-f4cdf56e0862">
