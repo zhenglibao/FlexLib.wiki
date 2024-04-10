@@ -1,3 +1,6 @@
+### FlexRootView
+FlexRootView provide the core ability for layout, but you should not use it directly in most case. Instead you should use FlexCustomView、FlexFrameView、FlexXmlBaseView.
+
 ### FlexBaseVC
 It's base class for View Controller. For different device, you can override getSafeArea to provide different area.
 
@@ -17,9 +20,6 @@ It's replacement for UITextView. This control will adjust it's frame when input 
 ### FlexModalView
 By default, FlexModalView instance will hide after initial. You can call showModalInView to display it and hideModal to hide it.
 
-### FlexRootView
-In most case you should use FlexBaseVC or FlexBaseTableCell. But you should use FlexRootView if you want to add custom layout to other view.
-
 ### FlexFrameView
 If you want to add xml layout view to traditional view, FlexFrameView is good for you. This class doesn't use flexbox layout. Instead it maintain a flexbox child view and give you an easy interface.
 
@@ -34,16 +34,5 @@ You should use it as parent if you want to add or delete views dynamically. Afte
 
 ### FlexCollectionView
 It's almost same as UICollectionView. The only difference is init method. This class override init method to make it available in xml file.
-
-### FlexHttpVC
-You can open it to navigate the xml layouts by HTTP Protocol.
-
-### FlexLayoutViewerVC
-You can browse all xml layouts in app bundle.
-
-### FlexSetPreviewVC
-You can change preview setting with this view controller.
-
-
 
 
