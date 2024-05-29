@@ -1,59 +1,44 @@
 ### 1.flexDirection: 控制子控件的主轴方向，默认值为col
 
-col, 纵向竖直排列，等价于其他平台的column排列方式
+![flexDirection](https://www.runoob.com/wp-content/uploads/2015/07/0cbe5f8268121114e87d0546e53cda6e.png)
 
-![column](https://user-gold-cdn.xitu.io/2017/12/25/1608d274f3d36520?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
+row：主轴为水平方向，起点在左端。
+row-reverse：主轴为水平方向，起点在右端。
+col（默认值）：主轴为垂直方向，起点在上沿。
+col-reverse：主轴为垂直方向，起点在下沿。
 
-row, 水平排列
-
-![row](https://user-gold-cdn.xitu.io/2017/12/25/1608d274448a4734?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
-
-col-reverse
-
-![col-reverse](https://user-gold-cdn.xitu.io/2017/12/25/1608d274f88da247?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
-
-row-reverse
-
-![row-reverse](https://user-gold-cdn.xitu.io/2017/12/25/1608d274f5df32a4?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
 
 ### 2.flexWrap 表示在主轴轴线上排列不下时，视图的换行方式，默认值 no-wrap
 
+![flexWrap](https://www.runoob.com/wp-content/uploads/2015/07/903d5b7df55779c03f2687a7d4d6bcea.png)
+
 no-wrap
 
-![no-wrap](https://user-gold-cdn.xitu.io/2017/12/25/1608d274fd9310c9?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
+![no-wrap](https://www.runoob.com/wp-content/uploads/2015/07/9da1f23965756568b4c6ea7124db7b9a.png)
 
 wrap
 
-![wrap](https://user-gold-cdn.xitu.io/2017/12/25/1608d27504a1e778?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
+![wrap](https://www.runoob.com/wp-content/uploads/2015/07/3c6b3c8b8fe5e26bca6fb57538cf72d9.jpg)
 
 wrap-reverse
 
-![wrap-reverse](https://user-gold-cdn.xitu.io/2017/12/25/1608d275053823fd?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
+![wrap-reverse](https://www.runoob.com/wp-content/uploads/2015/07/fb4cf2bab8b6b744b64f6d7a99cd577c.jpg)
 
 ### 3.justifyContent，控制在主轴方向上子控件如何分布，默认值为flex-start
 
+![justifyContent](https://www.runoob.com/wp-content/uploads/2015/07/c55dfe8e3422458b50e985552ef13ba5.png)
+
 flex-start:沿主轴起点对齐
-
 center: 居中对齐
-
 flex-end: 沿主轴终点对齐
-
 space-between: 两端对齐
-
-![两端对齐](https://user-gold-cdn.xitu.io/2017/12/25/1608d2751e764ed5?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
-
 space-around: 分散对齐
 
-![分散对齐](https://user-gold-cdn.xitu.io/2017/12/25/1608d27526597add?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
-
 ### 4.alignItems: 控制垂直于主轴方向上的对齐方式，该属性在只有一行内容时生效（多行时alignContent生效），默认为stretch
+![alignItems](https://www.runoob.com/wp-content/uploads/2015/07/2b0c39c7e7a80d5a784c8c2ca63cde17.png)
 
 flex-start， center， flex-end，space-between, space-around与justifyContent中的保持一致
-
 stretch:拉伸方式，比如父窗口纵向排列的话，相当于所有子元素宽度自动为100%
-
-![stretch](https://user-gold-cdn.xitu.io/2017/12/25/1608d27529552a7b?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
-
 baseline:基线对齐
 
 ### 5.alignContent: 控制垂直于主轴方向上的对齐方式，该属性在有多行内容时生效（单行时alignItems生效），默认为flex-start，所有属性值与alignItems一致
