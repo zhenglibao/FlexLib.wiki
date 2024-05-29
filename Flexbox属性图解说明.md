@@ -3,8 +3,11 @@
 ![flexDirection](https://www.runoob.com/wp-content/uploads/2015/07/0cbe5f8268121114e87d0546e53cda6e.png)
 
 row：主轴为水平方向，起点在左端。
+
 row-reverse：主轴为水平方向，起点在右端。
+
 col（默认值）：主轴为垂直方向，起点在上沿。
+
 col-reverse：主轴为垂直方向，起点在下沿。
 
 
@@ -29,16 +32,22 @@ wrap-reverse
 ![justifyContent](https://www.runoob.com/wp-content/uploads/2015/07/c55dfe8e3422458b50e985552ef13ba5.png)
 
 flex-start:沿主轴起点对齐
+
 center: 居中对齐
+
 flex-end: 沿主轴终点对齐
+
 space-between: 两端对齐
+
 space-around: 分散对齐
 
 ### 4.alignItems: 控制垂直于主轴方向上的对齐方式，该属性在只有一行内容时生效（多行时alignContent生效），默认为stretch
 ![alignItems](https://www.runoob.com/wp-content/uploads/2015/07/2b0c39c7e7a80d5a784c8c2ca63cde17.png)
 
 flex-start， center， flex-end，space-between, space-around与justifyContent中的保持一致
+
 stretch:拉伸方式，比如父窗口纵向排列的话，相当于所有子元素宽度自动为100%
+
 baseline:基线对齐
 
 ### 5.alignContent: 控制垂直于主轴方向上的对齐方式，该属性在有多行内容时生效（单行时alignItems生效），默认为flex-start，所有属性值与alignItems一致
