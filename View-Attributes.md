@@ -78,6 +78,8 @@
 ## FlexScrollView attributes:
 * horzScroll: boolean
 * vertScroll: boolean
+* heightFitContent: number  (参考属性注释）
+* widthFitContent: number  (参考属性注释）
 
 //1.8.2增加
 ## FlexTextView attributes
